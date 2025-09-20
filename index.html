@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Matías Di Mauro - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="izquierda">
+        <header class="headerizquierda"> SOBRE MÍ</header>
+        <div class="container-fluid">
+            <div class="row bg-light align-items-center">
+                <div class="col-md-6 mb-6">
+                    <h1>MATIAS</h1>
+                    <h1>DI</h1>
+                    <h1>MAURO</h1>
+                </div>
+
+                <div class="col-md-6 mb-6">
+                    <img src="yo.png" class="perfil" alt="perfil">
+                </div>
+            </div>
+        </div>
+
+        <div class="container text-center my-5">
+            <div class="row align-items-start">
+                <div class="col-md-4 mb-4">
+                    hola, soy mati, tengo 26 años y te doy la bienvenida a mi espacio personal, espero que te guste.
+                </div>
+                <div class="col-md-4 mb-4">
+                    soy desarrollador backend y estudiante en la tecnicatura en programación en la universidad tecnológica nacional.
+                </div>
+                <div class="col-md-4 mb-4">
+                    cuando no estoy programando me gusta jugar videojuegos, ver series o escuchar música.
+                </div>
+            </div>
+        </div>
+
+       
+        <button type="button" class="btn btn-danger d-block mx-auto mt-5" data-bs-toggle="modal" data-bs-target="#modalContacto">
+            CONTACTAME 
+        </button>
+
+        <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="modalContactoLabel">Formulario de Contacto</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                   
+                    <div class="modal-body">
+                        <form>
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Correo</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="3" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Enviar</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+            <div class="derecha">
+                <header class="headerderecha"> REDES SOCIALES Y TECNOLOGÍAS</header>
+                <div class="cards-container container">
+                    <div class="row">
+                        <div class="col-md-6 mb-6">
+                            <div class="card">
+                                <img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" class="card-img-top" alt="github">
+                                <div class="card-body">
+                                    <h5 class="card-title">GitHub</h5>
+                                    <p class="card-text">Seguí de cerca mis proyectos.</p>
+                                    <a href="https://github.com/matiasdimauro" class="btn btn-primary">Ir a la página</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-6">
+                            <div class="card">
+                                <img src="https://cdn-icons-png.flaticon.com/512/4401/4401412.png" class="card-img-top" alt="linkedin">
+                                <div class="card-body">
+                                    <h5 class="card-title">LinkedIn</h5>
+                                    <p class="card-text">Conoce más sobre mi carrera y formación.</p>
+                                    <a href="https://www.linkedin.com/in/matiasdimauro/" class="btn btn-primary">Ir a la página</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="carousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://cdn.freebiesupply.com/logos/large/2x/csharp-logo-black-and-white.png" class="d-block w-100" alt="c#">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://cdn.freebiesupply.com/logos/large/2x/microsoft-sql-server-logo-black-and-white.png" class="d-block w-100" alt="sql">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.freeiconspng.com/uploads/c--logo-icon-12.png" class="d-block w-100" alt="c++">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div></div>
+
+</body>
+
+</html>

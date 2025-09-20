@@ -1,0 +1,123 @@
+﻿.izquierda, .derecha {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+}
+
+h1 
+{
+    color: #E7473C;
+    text-align: center;
+    font-family: 'Copperplate Gothic', sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 100px;
+    font-weight: bold;
+    text-shadow: 2px 2px #ccc;
+}
+
+.btn-primary {
+    background-color: #F0F0F0;
+    border: none;
+    color: black;
+}
+.btn-primary:hover {
+    background-color: #E7473C;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #F0F0F0;
+    font-size: 25px;
+    font-weight: bold;
+    border: none;
+    color: #E7473C;
+}
+
+    .btn-danger:hover {
+        background-color: #E7473C;
+        color: #F0F0F0;
+    }
+
+.izquierda {
+    width: 50%;
+    background-color: #F0F0F0;
+    font-family: 'Lato', sans-serif;
+    color: #E7473C;
+    display: flex;
+    flex-direction: column;
+    justify-content: start; /* centra horizontalmente el texto */
+    align-items: start; /* centra verticalmente el texto */
+    text-align: left; /* texto alineado a la izquierda */
+    padding-left: 30px; /* separa un poco del borde */
+}
+
+.derecha {
+    width: 50%;
+    font-family: 'Lato', sans-serif;
+    right: 0;
+    background: #E7473C;
+}
+
+.perfil {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #E7473C;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    object-fit: fill;
+    margin-bottom: 50px;
+    margin-top:50px;
+
+}
+
+.cards-container {
+    padding: 100px;
+}
+
+.headerizquierda {
+    text-align: start;
+    color: #E7473C;
+    font-family: 'Lato', sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+    font-weight: normal;
+}
+
+.headerderecha {
+    text-align: end;
+    color: #F0F0F0;
+    font-family: 'Lato', sans-serif;
+    font-size: 20px;
+    padding-right: 30px;
+    margin-top: 40px;
+    font-weight: normal;
+}
+
+
+.card-img-top {
+    width: 150px;
+    height: 150px; 
+    object-fit: cover; 
+    margin: 0 auto; 
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    font-weight: normal;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+#carousel {
+    max-width: 600px;
+    margin: 0 auto; 
+}
+
+    #carousel img {
+        object-fit: contain;
+        height: 400px; 
+    }
